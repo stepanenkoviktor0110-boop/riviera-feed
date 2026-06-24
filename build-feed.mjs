@@ -61,13 +61,21 @@ const fetchPage = async (url) => {
   let last = '';
   for (const d of delays) {
     if (d) await sleep(d);
-    const r = await fetch(url, { headers: {
-      'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
-      'Accept': 'text/html,application/xhtml+xml',
-      'Accept-Language': 'ru-RU,ru;q=0.9',
-    } });
-    if (r.ok) return r.text();
-    last = `HTTP ${r.status}`;
+    const ac = new AbortController();
+    const timer = setTimeout(() => ac.abort(), 30000); // без таймаута fetch может зависнуть навечно
+    try {
+      const r = await fetch(url, { headers: {
+        'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+        'Accept': 'text/html,application/xhtml+xml',
+        'Accept-Language': 'ru-RU,ru;q=0.9',
+      }, signal: ac.signal });
+      if (r.ok) return r.text();
+      last = `HTTP ${r.status}`;
+    } catch (e) {
+      last = e.message;
+    } finally {
+      clearTimeout(timer);
+    }
   }
   throw new Error(last);
 };
@@ -132,6 +140,12 @@ ${offXml}
 </yml_catalog>
 `;
 
+// last-known-good guard: если сайт недоступен и НИ один оффер не собрался — не писать
+// пустой фид (он сломал бы карточки бота), оставить закоммиченный seed, выйти успешно.
+if (offers.length === 0) {
+  console.error('Источник недоступен: 0 офферов. Не перезаписываю riviera-feed.xml (last-known-good), выход 0.');
+  process.exit(0);
+}
 writeFileSync(new URL('./riviera-feed.xml', import.meta.url), yml, 'utf8');
 console.log(`\nИтого офферов: ${offers.length} / ${ITEMS.length}`);
 console.log(`Наличие (available=true): ${offers.filter(o => o.avail).length}`);
