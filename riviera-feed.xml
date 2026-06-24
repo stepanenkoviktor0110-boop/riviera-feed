@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<yml_catalog date="2026-06-17T00:00:00+03:00">
+  <shop>
+    <name>Ривьера-Авто</name>
+    <company>Ривьера-Авто</company>
+    <url>https://riviera-cars.ru</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Авто в наличии (ОАЭ)</category>
+      <category id="2">Авто в наличии (Китай)</category>
+      <category id="3">Под заказ с аукционов Японии</category>
+    </categories>
+    <offers>
+    <offer id="188" available="true">
+      <url>https://riviera-cars.ru/stock/uae/mitsubishi/l200/188</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/188/mitsubishi-l200-photo-big.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>188</vendorCode>
+      <name>Mitsubishi L200 2024 года</name>
+      <description>Mitsubishi L200 2024 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Mitsubishi L200, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="308" available="true">
+      <url>https://riviera-cars.ru/stock/uae/toyota/corolla-cross/308</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/308/2_1771998492_699e8d1c66689.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>308</vendorCode>
+      <name>Toyota Corolla Cross 2025 года</name>
+      <description>Toyota Corolla Cross 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Corolla Cross, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="265" available="true">
+      <url>https://riviera-cars.ru/stock/uae/renault/duster/265</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/265/931648ef-2d56-4130-96b4-5b17cbd644c2_1769069543_6971dbe76851c.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>265</vendorCode>
+      <name>Renault Duster 2025 года</name>
+      <description>Renault Duster 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Renault Duster, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="284" available="true">
+      <url>https://riviera-cars.ru/stock/uae/toyota/veloz/284</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/284/5192825970556079115_1770101888_69819c80d2a2e.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>284</vendorCode>
+      <name>Toyota Veloz 2025 года</name>
+      <description>Toyota Veloz 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Veloz, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="275" available="true">
+      <url>https://riviera-cars.ru/stock/uae/kia/sportage/275</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/275/i_17__1781241753_6a2b9799def19.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>275</vendorCode>
+      <name>KIA Sportage 2025 года</name>
+      <description>KIA Sportage 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Kia Sportage, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="303" available="true">
+      <url>https://riviera-cars.ru/stock/uae/suzuki/across/303</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/303/5812403255298952503_1771490450_6996cc9211bf1.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>303</vendorCode>
+      <name>SUZUKI ACROSS 2025 года</name>
+      <description>SUZUKI ACROSS 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Suzuki Across, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="267" available="true">
+      <url>https://riviera-cars.ru/stock/uae/toyota/fortuner/267</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/oae/267/c569fe9eb3f6441ebd4f1d13a9cbf8a1-_1769496338_69785f1299a25.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>267</vendorCode>
+      <name>Toyota Fortuner 2025 года</name>
+      <description>Toyota Fortuner 2025 года. Авто в наличии (ОАЭ). В наличии, сток ОАЭ, без пробега. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Fortuner, в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="340" available="true">
+      <url>https://riviera-cars.ru/stock/china/mercedes-benz/glb/340</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/china/340/54EBEA78-4C0E-4B90-881A-6A7ADD6D7506_1779603104_6a1296a0817d3.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>340</vendorCode>
+      <name>Mercedes-Benz  GLB 2021 года, пробег 49000 км</name>
+      <description>Mercedes-Benz GLB 2021 года, пробег 49000 км. Авто в наличии (Китай). В наличии, сток Китай, доставка в Россию. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Mercedes Benz Glb, в наличии, готовый автомобиль, авто из Китая, сток Китай. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="330" available="true">
+      <url>https://riviera-cars.ru/stock/china/honda/civic/330</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/china/330/CF959352-C2E1-4745-BFAE-E8041BB7DA0F_1777193446_69edd1e6664bd.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>330</vendorCode>
+      <name>Honda Civic 2022 года, пробег 49000 км</name>
+      <description>Honda Civic 2022 года, пробег 49000 км. Авто в наличии (Китай). В наличии, сток Китай, доставка в Россию. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Honda Civic, в наличии, готовый автомобиль, авто из Китая, сток Китай. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="329" available="true">
+      <url>https://riviera-cars.ru/stock/china/kia/kx3/329</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://riviera-cars.ru/netcat_files/zgk_custom_cars/china/329/4A017F01-2721-4204-B2E0-387175C7D6D7_1777181101_69eda1ad2aea5.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>329</vendorCode>
+      <name>KIA KX3 2022 года, пробег 18300 км</name>
+      <description>KIA KX3 2022 года, пробег 18300 км. Авто в наличии (Китай). В наличии, сток Китай, доставка в Россию. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Kia Kx3, в наличии, готовый автомобиль, авто из Китая, сток Китай. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="zpoNkyHMzUmW4q" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/hiace-van/zpoNkyHMzUmW4q</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://7.tru.ru/imgs/3YXk0xw9y0RFcxHi6M14CU1KySujNUN0p4tFV0stahijuGEHJ7i4XS</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>zpoNkyHMzUmW4q</vendorCode>
+      <name>TOYOTA HIACE VAN 2019 года, пробег 229000 км с аукциона Японии</name>
+      <description>TOYOTA HIACE VAN 2019 года, пробег 229000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Hiace Van, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="zYK9ot1wHCoBrL" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/succeed/zYK9ot1wHCoBrL</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://7.tru.ru/imgs/5YqNlfT6Ks4UWJWpcduQbImuMqkETwFycMZlBuYbm</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>zYK9ot1wHCoBrL</vendorCode>
+      <name>TOYOTA SUCCEED 2012 года, пробег 261000 км с аукциона Японии</name>
+      <description>TOYOTA SUCCEED 2012 года, пробег 261000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Succeed, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="zdafOcPBfGFnBM" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/raize/zdafOcPBfGFnBM</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://7.tru.ru/imgs/spRu0bN1wyokHTBP8REyxRJrsFGoCmqkVXBP2vlL0JVf8r</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>zdafOcPBfGFnBM</vendorCode>
+      <name>TOYOTA RAIZE 2021 года, пробег 35000 км с аукциона Японии</name>
+      <description>TOYOTA RAIZE 2021 года, пробег 35000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Raize, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="zaTMDCDhRapKGD" available="false">
+      <url>https://riviera-cars.ru/cars/japan/mazda/bongo-van/zaTMDCDhRapKGD</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https:///ioss(resize=1200,quality=100)oWmDw5R35tHYix4u74W2fbANsPC9yuWJfreSo5ImheAUFdyKpKC</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>zaTMDCDhRapKGD</vendorCode>
+      <name>MAZDA BONGO VAN 2015 года, пробег 165000 км с аукциона Японии</name>
+      <description>MAZDA BONGO VAN 2015 года, пробег 165000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Mazda Bongo Van, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="2f2YGLzdmkCQxK5" available="false">
+      <url>https://riviera-cars.ru/cars/japan/nissan/serena/2f2YGLzdmkCQxK5</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/2f2YGLzdmkCQxK5/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>2f2YGLzdmkCQxK5</vendorCode>
+      <name>NISSAN SERENA 2019 года, пробег 138000 км с аукциона Японии</name>
+      <description>NISSAN SERENA 2019 года, пробег 138000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Nissan Serena, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="06n7pSluASziTXH" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/porte/06n7pSluASziTXH</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/06n7pSluASziTXH/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>06n7pSluASziTXH</vendorCode>
+      <name>TOYOTA PORTE 2014 года, пробег 188000 км с аукциона Японии</name>
+      <description>TOYOTA PORTE 2014 года, пробег 188000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Porte, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="2eIWJJsKcCBZtwm" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/prius/2eIWJJsKcCBZtwm</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/2eIWJJsKcCBZtwm/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>2eIWJJsKcCBZtwm</vendorCode>
+      <name>TOYOTA PRIUS 2022 года, пробег 77000 км с аукциона Японии</name>
+      <description>TOYOTA PRIUS 2022 года, пробег 77000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Prius, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="0n0zmlfsE59PQhM" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/aqua/0n0zmlfsE59PQhM</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/0n0zmlfsE59PQhM/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>0n0zmlfsE59PQhM</vendorCode>
+      <name>TOYOTA AQUA 2016 года, пробег 85000 км с аукциона Японии</name>
+      <description>TOYOTA AQUA 2016 года, пробег 85000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Aqua, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="0n9d5Q79QBeiosL" available="false">
+      <url>https://riviera-cars.ru/cars/japan/honda/vezel/0n9d5Q79QBeiosL</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/0n9d5Q79QBeiosL/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>0n9d5Q79QBeiosL</vendorCode>
+      <name>HONDA VEZEL 2015 года, пробег 118000 км с аукциона Японии</name>
+      <description>HONDA VEZEL 2015 года, пробег 118000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Honda Vezel, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="67IEYPpa5XazuF" available="false">
+      <url>https://riviera-cars.ru/cars/japan/suzuki/swift/67IEYPpa5XazuF</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/67IEYPpa5XazuF/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>67IEYPpa5XazuF</vendorCode>
+      <name>SUZUKI SWIFT 2023 года, пробег 29000 км с аукциона Японии</name>
+      <description>SUZUKI SWIFT 2023 года, пробег 29000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Suzuki Swift, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="01UeVdoN7eQ6Q3i" available="false">
+      <url>https://riviera-cars.ru/cars/japan/nissan/serena/01UeVdoN7eQ6Q3i</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/01UeVdoN7eQ6Q3i/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>01UeVdoN7eQ6Q3i</vendorCode>
+      <name>NISSAN SERENA 2012 года, пробег 125000 км с аукциона Японии</name>
+      <description>NISSAN SERENA 2012 года, пробег 125000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Nissan Serena, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="59s03uUN5wAllC" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/raize/59s03uUN5wAllC</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/59s03uUN5wAllC/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>59s03uUN5wAllC</vendorCode>
+      <name>TOYOTA RAIZE 2019 года, пробег 47000 км с аукциона Японии</name>
+      <description>TOYOTA RAIZE 2019 года, пробег 47000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Raize, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="01JmFcceIvxMfsa" available="false">
+      <url>https://riviera-cars.ru/cars/japan/toyota/noah/01JmFcceIvxMfsa</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/01JmFcceIvxMfsa/3.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>01JmFcceIvxMfsa</vendorCode>
+      <name>TOYOTA NOAH 2014 года, пробег 70000 км с аукциона Японии</name>
+      <description>TOYOTA NOAH 2014 года, пробег 70000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Toyota Noah, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    <offer id="01TMPnGlPKxfm6X" available="false">
+      <url>https://riviera-cars.ru/cars/japan/honda/civic/01TMPnGlPKxfm6X</url>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://cdn.zgkstudio.ru/ioss(resize=1200,quality=100)/japan/01TMPnGlPKxfm6X/2.webp</picture>
+      <vendor>Ривьера-Авто</vendor>
+      <vendorCode>01TMPnGlPKxfm6X</vendorCode>
+      <name>HONDA CIVIC 2010 года, пробег 51000 км с аукциона Японии</name>
+      <description>HONDA CIVIC 2010 года, пробег 51000 км с аукциона Японии. Под заказ с аукционов Японии. Поставка под заказ, предэкспортная проверка, доставка в РФ. Доставка в РФ, автоцентр «Ривьера Авто», Омск. Запросы: Honda Civic, авто из Японии, под заказ, аукцион Японии, японский автомобиль. Актуальную цену, комплектацию и наличие уточняйте у менеджера.</description>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>
