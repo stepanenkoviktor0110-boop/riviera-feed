@@ -23,7 +23,7 @@ const ITEMS = [
   { u: 'https://riviera-cars.ru/stock/china/mercedes-benz/glb/340',   cat: 'china' },
   { u: 'https://riviera-cars.ru/stock/china/honda/civic/330',         cat: 'china' },
   { u: 'https://riviera-cars.ru/stock/china/kia/kx3/329',             cat: 'china' },
-  // — ЯПОНИЯ, аукционные лоты (под заказ/пример, available=false)
+  // — ЯПОНИЯ (под заказ, available=false)
   { u: 'https://riviera-cars.ru/cars/japan/toyota/hiace-van/zpoNkyHMzUmW4q', cat: 'japan' },
   { u: 'https://riviera-cars.ru/cars/japan/toyota/succeed/zYK9ot1wHCoBrL',   cat: 'japan' },
   { u: 'https://riviera-cars.ru/cars/japan/toyota/raize/zdafOcPBfGFnBM',     cat: 'japan' },
@@ -43,7 +43,7 @@ const ITEMS = [
 const CATS = {
   uae:   { id: 1, name: 'Авто в наличии (ОАЭ)',           avail: true,  phrase: 'В наличии, сток ОАЭ, без пробега',          syn: 'в наличии, готовый автомобиль, авто из ОАЭ, сток ОАЭ' },
   china: { id: 2, name: 'Авто в наличии (Китай)',         avail: true,  phrase: 'В наличии, сток Китай, доставка в Россию',  syn: 'в наличии, готовый автомобиль, авто из Китая, сток Китай' },
-  japan: { id: 3, name: 'Под заказ с аукционов Японии',   avail: false, phrase: 'Поставка под заказ, предэкспортная проверка, доставка в РФ', syn: 'авто из Японии, под заказ, аукцион Японии, японский автомобиль' },
+  japan: { id: 3, name: 'Под заказ из Японии',            avail: false, phrase: 'Поставка под заказ, предэкспортная проверка, доставка в РФ', syn: 'авто из Японии, под заказ, японский автомобиль' },
 };
 
 const decode = (s) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&')
@@ -54,6 +54,14 @@ const attr = (html, prop) => {
   return m ? decode(m[1]) : '';
 };
 const titleCase = (s) => s.replace(/-/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+// Срезаем слово «аукцион» (и форму «с аукциона/аукционов Японии») из текстов сайта:
+// бот Ривьеры не произносит «аукцион», а og:title карточек несёт «… с аукциона Японии».
+// Источник запрета — промпт/SI кабинета; здесь чистим сам носитель в RAG/карточке.
+const scrubAuction = (s) => String(s || '')
+  .replace(/\s*[,—-]?\s*(?:под заказ\s+)?с\s+аукцион\p{L}*\s+Японии/giu, '')
+  .replace(/аукционн?ый\s+лист/giu, '')
+  .replace(/аукцион\p{L}*/giu, '')
+  .replace(/\s{2,}/g, ' ').replace(/\s+([,.;:])/g, '$1').trim();
 
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const fetchPage = async (url) => {
@@ -88,8 +96,8 @@ for (const it of ITEMS) {
   const model = titleCase(seg[3]);
   try {
     const html = await fetchPage(it.u);
-    const ogTitle = attr(html, 'og:title');
-    const ogDesc  = attr(html, 'og:description');
+    const ogTitle = scrubAuction(attr(html, 'og:title'));
+    const ogDesc  = scrubAuction(attr(html, 'og:description'));
     const metaDesc = attr(html, 'description');
     const picture = attr(html, 'og:image');
     const url = attr(html, 'og:url') || it.u;
